@@ -1,0 +1,225 @@
+date,item,made,thrown_away
+2026-09-07,Croissant,32,3
+2026-09-07,Muffin,24,3
+2026-09-07,Sandwich,21,4
+2026-09-07,Fruit cup,15,7
+2026-09-08,Croissant,32,5
+2026-09-08,Muffin,24,3
+2026-09-08,Sandwich,21,3
+2026-09-08,Fruit cup,15,8
+2026-09-09,Croissant,32,6
+2026-09-09,Muffin,24,6
+2026-09-09,Sandwich,21,1
+2026-09-09,Fruit cup,15,9
+2026-09-10,Croissant,32,6
+2026-09-10,Muffin,24,2
+2026-09-10,Sandwich,21,2
+2026-09-10,Fruit cup,15,6
+2026-09-11,Croissant,32,8
+2026-09-11,Muffin,24,5
+2026-09-11,Sandwich,21,2
+2026-09-11,Fruit cup,15,8
+2026-09-12,Croissant,32,5
+2026-09-12,Muffin,24,0
+2026-09-12,Sandwich,21,1
+2026-09-12,Fruit cup,15,6
+2026-09-13,Croissant,32,7
+2026-09-13,Muffin,24,5
+2026-09-13,Sandwich,21,2
+2026-09-13,Fruit cup,15,6
+2026-09-14,Croissant,32,1
+2026-09-14,Muffin,24,4
+2026-09-14,Sandwich,21,4
+2026-09-14,Fruit cup,15,8
+2026-09-15,Croissant,32,2
+2026-09-15,Muffin,24,4
+2026-09-15,Sandwich,21,3
+2026-09-15,Fruit cup,15,8
+2026-09-16,Croissant,32,0
+2026-09-16,Muffin,25,0
+2026-09-16,Sandwich,21,5
+2026-09-16,Fruit cup,15,7
+2026-09-17,Croissant,32,11
+2026-09-17,Muffin,24,6
+2026-09-17,Sandwich,21,4
+2026-09-17,Fruit cup,15,7
+2026-09-18,Croissant,32,10
+2026-09-18,Muffin,24,4
+2026-09-18,Sandwich,21,3
+2026-09-18,Fruit cup,15,7
+2026-09-19,Croissant,32,4
+2026-09-19,Muffin,24,2
+2026-09-19,Sandwich,23,0
+2026-09-19,Fruit cup,15,7
+2026-09-20,Croissant,32,5
+2026-09-20,Muffin,24,2
+2026-09-20,Sandwich,21,2
+2026-09-20,Fruit cup,15,7
+2026-09-21,Croissant,32,1
+2026-09-21,Muffin,24,6
+2026-09-21,Sandwich,21,4
+2026-09-21,Fruit cup,15,8
+2026-09-22,Croissant,32,3
+2026-09-22,Muffin,24,1
+2026-09-22,Sandwich,21,2
+2026-09-22,Fruit cup,15,8
+2026-09-23,Croissant,32,7
+2026-09-23,Muffin,24,2
+2026-09-23,Sandwich,21,5
+2026-09-23,Fruit cup,15,9
+2026-09-24,Croissant,32,6
+2026-09-24,Muffin,24,4
+2026-09-24,Sandwich,21,1
+2026-09-24,Fruit cup,15,9
+2026-09-25,Croissant,32,1
+2026-09-25,Muffin,24,6
+2026-09-25,Sandwich,21,1
+2026-09-25,Fruit cup,15,8
+2026-09-26,Croissant,32,1
+2026-09-26,Muffin,24,3
+2026-09-26,Sandwich,21,2
+2026-09-26,Fruit cup,15,8
+2026-09-27,Croissant,32,1
+2026-09-27,Muffin,24,0
+2026-09-27,Sandwich,21,1
+2026-09-27,Fruit cup,15,7
+2026-09-28,Croissant,32,3
+2026-09-28,Muffin,24,5
+2026-09-28,Sandwich,21,3
+2026-09-28,Fruit cup,15,10
+2026-09-29,Croissant,32,3
+2026-09-29,Muffin,24,5
+2026-09-29,Sandwich,21,7
+2026-09-29,Fruit cup,15,8
+2026-09-30,Croissant,32,4
+2026-09-30,Muffin,24,3
+2026-09-30,Sandwich,21,6
+2026-09-30,Fruit cup,15,8
+2026-10-01,Croissant,32,10
+2026-10-01,Muffin,24,6
+2026-10-01,Sandwich,21,3
+2026-10-01,Fruit cup,15,8
+2026-10-02,Croissant,32,5
+2026-10-02,Muffin,24,8
+2026-10-02,Sandwich,21,3
+2026-10-02,Fruit cup,15,7
+2026-10-03,Croissant,32,0
+2026-10-03,Muffin,25,0
+2026-10-03,Sandwich,21,3
+2026-10-03,Fruit cup,15,7
+2026-10-04,Croissant,32,5
+2026-10-04,Muffin,24,2
+2026-10-04,Sandwich,22,0
+2026-10-04,Fruit cup,15,7
+2026-10-05,Croissant,32,9
+2026-10-05,Muffin,24,4
+2026-10-05,Sandwich,21,2
+2026-10-05,Fruit cup,15,7
+2026-10-06,Croissant,32,4
+2026-10-06,Muffin,24,4
+2026-10-06,Sandwich,21,1
+2026-10-06,Fruit cup,15,10
+2026-10-07,Croissant,32,11
+2026-10-07,Muffin,24,6
+2026-10-07,Sandwich,21,8
+2026-10-07,Fruit cup,15,10
+2026-10-08,Croissant,32,2
+2026-10-08,Muffin,24,4
+2026-10-08,Sandwich,21,2
+2026-10-08,Fruit cup,15,9
+2026-10-09,Croissant,32,8
+2026-10-09,Muffin,24,3
+2026-10-09,Sandwich,21,2
+2026-10-09,Fruit cup,15,7
+2026-10-10,Croissant,32,6
+2026-10-10,Muffin,24,3
+2026-10-10,Sandwich,21,3
+2026-10-10,Fruit cup,15,8
+2026-10-11,Croissant,32,3
+2026-10-11,Muffin,24,0
+2026-10-11,Sandwich,21,3
+2026-10-11,Fruit cup,15,7
+2026-10-12,Croissant,32,7
+2026-10-12,Muffin,24,1
+2026-10-12,Sandwich,21,5
+2026-10-12,Fruit cup,15,8
+2026-10-13,Croissant,32,9
+2026-10-13,Muffin,24,3
+2026-10-13,Sandwich,21,7
+2026-10-13,Fruit cup,15,8
+2026-10-14,Croissant,32,7
+2026-10-14,Muffin,24,4
+2026-10-14,Sandwich,21,4
+2026-10-14,Fruit cup,15,8
+2026-10-15,Croissant,32,9
+2026-10-15,Muffin,24,7
+2026-10-15,Sandwich,21,3
+2026-10-15,Fruit cup,15,7
+2026-10-16,Croissant,32,7
+2026-10-16,Muffin,24,0
+2026-10-16,Sandwich,21,2
+2026-10-16,Fruit cup,15,9
+2026-10-17,Croissant,32,2
+2026-10-17,Muffin,24,2
+2026-10-17,Sandwich,21,3
+2026-10-17,Fruit cup,15,7
+2026-10-18,Croissant,32,7
+2026-10-18,Muffin,24,3
+2026-10-18,Sandwich,21,4
+2026-10-18,Fruit cup,15,6
+2026-10-19,Croissant,32,5
+2026-10-19,Muffin,24,5
+2026-10-19,Sandwich,21,8
+2026-10-19,Fruit cup,15,8
+2026-10-20,Croissant,32,4
+2026-10-20,Muffin,24,5
+2026-10-20,Sandwich,21,7
+2026-10-20,Fruit cup,15,7
+2026-10-21,Croissant,32,9
+2026-10-21,Muffin,24,7
+2026-10-21,Sandwich,21,5
+2026-10-21,Fruit cup,15,7
+2026-10-22,Croissant,32,7
+2026-10-22,Muffin,24,4
+2026-10-22,Sandwich,21,4
+2026-10-22,Fruit cup,15,8
+2026-10-23,Croissant,32,11
+2026-10-23,Muffin,24,6
+2026-10-23,Sandwich,21,4
+2026-10-23,Fruit cup,15,8
+2026-10-24,Croissant,32,4
+2026-10-24,Muffin,24,0
+2026-10-24,Sandwich,21,2
+2026-10-24,Fruit cup,15,7
+2026-10-25,Croissant,36,0
+2026-10-25,Muffin,29,0
+2026-10-25,Sandwich,21,3
+2026-10-25,Fruit cup,15,8
+2026-10-26,Croissant,32,8
+2026-10-26,Muffin,24,4
+2026-10-26,Sandwich,21,2
+2026-10-26,Fruit cup,15,9
+2026-10-27,Croissant,32,3
+2026-10-27,Muffin,24,2
+2026-10-27,Sandwich,21,2
+2026-10-27,Fruit cup,15,8
+2026-10-28,Croissant,32,6
+2026-10-28,Muffin,24,2
+2026-10-28,Sandwich,21,4
+2026-10-28,Fruit cup,15,7
+2026-10-29,Croissant,32,6
+2026-10-29,Muffin,24,6
+2026-10-29,Sandwich,21,4
+2026-10-29,Fruit cup,15,9
+2026-10-30,Croissant,32,8
+2026-10-30,Muffin,26,0
+2026-10-30,Sandwich,21,4
+2026-10-30,Fruit cup,15,9
+2026-10-31,Croissant,32,1
+2026-10-31,Muffin,24,0
+2026-10-31,Sandwich,21,0
+2026-10-31,Fruit cup,15,7
+2026-11-01,Croissant,32,4
+2026-11-01,Muffin,24,0
+2026-11-01,Sandwich,21,3
+2026-11-01,Fruit cup,15,6
